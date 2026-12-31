@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Xuyuan Xiong / Homepage</title>
+    <meta
+      name="description"
+      content="Personal academic homepage of Xuyuan Xiong, a first-year PhD student at The University of Hong Kong."
+    />
+    <link rel="canonical" href="https://xjxyys.github.io/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="site-title" href="#about">Xuyuan Xiong / Homepage</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#news">News</a>
+          <a href="#industry">Industry</a>
+          <!-- <a href="#experience">Research</a> -->
+          <a href="#education">Education</a>
+          <a href="#publications">Publications</a>
+          <a href="#blog">Blog</a>
+          <a href="#awards">Awards</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="main-content">
+        <section id="about" class="intro-section">
+          <div class="about-grid">
+            <div class="about-copy">
+              <h1 class="hero-name">Xuyuan Xiong</h1>
+              <p class="hero-tagline">First-year PhD Student, The University of Hong Kong</p>
+              <p class="research-tags" aria-label="Research topics">
+                <a href="#topic-pretraining">Pretraining, Scaling &amp; Architecture</a>
+                <span class="sep" aria-hidden="true">|</span>
+                <a href="#topic-posttraining">Post-Training &amp; Reasoning</a>
+                <span class="sep" aria-hidden="true">|</span>
+                <a href="#topic-optimization">Optimization</a>
+              </p>
+              <p>
+                I am a first-year PhD student at <a href="https://www.hku.hk/">The
+                University of Hong Kong</a>, supervised by
+                <a href="https://xh-liu.github.io/">Prof. Xihui Liu</a> and
+                <a href="http://luoping.me/">Prof. Ping Luo</a>.
+              </p>
+              <p>
+                Before joining HKU, I studied Big Data and Management Science at
+                <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, where I ranked
+                1st out of 40 students with a GPA of 93.69/100. During my undergraduate years, I was
+                fortunate to collaborate with
+                <a href="https://openreview.net/profile?id=~Cheng_Hua1">Prof. Cheng Hua</a>,
+                <a href="https://zhuoranyang.github.io/">Prof. Zhuoran Yang</a>, and
+                <a href="https://www.acem.sjtu.edu.cn/en/faculty/yaotao.html">Prof. Tao Yao</a>.
+              </p>
+            </div>
+
+            <aside class="about-profile" aria-label="Profile and contact">
+              <div class="profile-photo">
+                <img src="assets/profile.png" alt="Portrait of Xuyuan Xiong" />
+              </div>
+              <p class="about-meta">
+                The University of Hong Kong<br />
+                Hong Kong
+              </p>
+              <ul class="about-links">
+                <li><a href="mailto:xiongxuyuan@connect.hku.hk"><span aria-hidden="true">✉</span> Email</a></li>
+                <li><a href="https://github.com/xjxyys"><span aria-hidden="true">↗</span> GitHub</a></li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <section id="news">
+          <h2>News</h2>
+          <table class="news-table">
+            <tbody>
+              <tr>
+                <th scope="row">Nov 2026</th>
+                <td>Posted <a href="attention-latent-feedback/"><b>Attention Latent Feedback</b></a> on <a href="https://arxiv.org/abs/2611.31154">arXiv</a>: depth-wise cross-token latent feedback for MoE pretraining.</td>
+              </tr>
+              <tr>
+                <th scope="row">Oct 2026</th>
+                <td>Released <a href="https://interactive-active-ai.github.io/NextTransformer/"><b>NextTransformer</b></a>, an open framework and fair benchmark for next-generation Transformer architectures (<a href="https://github.com/Interactive-Active-AI/NextTransformer">code</a>).</td>
+              </tr>
+              <tr>
+                <th scope="row">Oct 2026</th>
+                <td>Posted <a href="truncate-or-not/"><b>Truncate or Not?</b></a>, our scaling study of looped Transformers with truncated backpropagation (<a href="https://arxiv.org/abs/2610.26030">arXiv</a>, <a href="https://github.com/xjxyys/Truncate-or-Not">code</a>).</td>
+              </tr>
+              <tr>
+                <th scope="row">Sep 2026</th>
+                <td><a href="https://arxiv.org/abs/2609.30391"><b>QTPT</b></a> is accepted to <b>NeurIPS 2026</b>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="industry">
+          <h2>Industry Experience</h2>
+          <div class="experience-list">
+            <article class="experience-item">
+              <a class="institution-logo institution-logo--minimax" href="https://www.minimax.io/" aria-label="MiniMax official website">
+                <img src="assets/institutions/minimax.png" alt="MiniMax logo" />
+              </a>
+              <div>
+                <div class="item-heading"><h3><a href="https://www.minimax.io/">MiniMax</a></h3><time>Dec. 2026 – Present</time></div>
+                <p>Research Intern @ Pretraining</p>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <a class="institution-logo institution-logo--kling" href="https://klingai.com/" aria-label="Kling AI official website">
+                <img src="assets/institutions/kling.png" alt="Kling AI logo" />
+              </a>
+              <div>
+                <div class="item-heading"><h3><a href="https://klingai.com/">Kling</a></h3><time>Dec. 2025 – Dec. 2026</time></div>
+                <p>Research Intern · Advisors: Dr. Ziyuan Huang and Dr. Xintao Wang</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!--
+        <section id="experience">
+          <h2>Research Experience</h2>
+          <div class="experience-list">
+            <article class="experience-item">
+              <div class="institution-logo institution-logo--yale">
+                <img src="assets/institutions/yale.png" alt="Yale University logo" />
+              </div>
+              <div>
+                <div class="item-heading"><h3>Yang Lab, Yale University</h3><time>Sep. 2026 – Present</time></div>
+                <p>Research Collaborator · with Siyu Chen; PI: Prof. Zhuoran Yang</p>
+                <p>Researching LLM architectures and scaling, with a focus on looped Transformers, latent reasoning, and KV cache efficiency.</p>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="institution-logo institution-logo--sjtu">
+                <img src="assets/institutions/sjtu.png" alt="Shanghai Jiao Tong University logo" />
+              </div>
+              <div>
+                <div class="item-heading"><h3>Hua Lab, Shanghai Jiao Tong University</h3><time>Feb. 2025 – Jul. 2025</time></div>
+                <p>Undergraduate Research Intern · Supervisor: Prof. Cheng Hua</p>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="institution-logo institution-logo--yale">
+                <img src="assets/institutions/yale.png" alt="Yale University logo" />
+              </div>
+              <div>
+                <div class="item-heading"><h3>Yang Lab, Yale University</h3><time>Sep. 2024 – Jun. 2025</time></div>
+                <p>Undergraduate Research Intern · Mentor: Siyu Chen; Supervisor: Prof. Zhuoran Yang</p>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="institution-logo institution-logo--sjtu">
+                <img src="assets/institutions/sjtu.png" alt="Shanghai Jiao Tong University logo" />
+              </div>
+              <div>
+                <div class="item-heading"><h3>Data-Driven Management Decision Making Lab, SJTU</h3><time>Sep. 2023 – Jun. 2025</time></div>
+                <p>Undergraduate Research Intern · Supervisor: Prof. Tao Yao</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        -->
+
+        <section id="education">
+          <h2>Education</h2>
+          <div class="experience-list">
+            <article class="experience-item">
+              <div class="institution-logo institution-logo--hku">
+                <img src="assets/institutions/hku.png" alt="The University of Hong Kong logo" />
+              </div>
+              <div>
+                <div class="item-heading"><h3>The University of Hong Kong</h3><time>Sep. 2026 – Present</time></div>
+                <p>PhD Student</p>
+                <p>Supervisors: Prof. Xihui Liu and Prof. Ping Luo</p>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="institution-logo institution-logo--sjtu">
+                <img src="assets/institutions/sjtu.png" alt="Shanghai Jiao Tong University logo" />
+              </div>
+              <div>
+                <div class="item-heading"><h3>Shanghai Jiao Tong University</h3><time>Sep. 2021 – Jun. 2026</time></div>
+                <p>Bachelor's Program in Big Data and Management Science</p>
+                <p>Rank 1/40 · GPA 93.69/100 (4.10/4.30)</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="publications">
+          <h2>Selected Publications &amp; Projects</h2>
+
+          <div class="thread-block" id="topic-pretraining">
+            <div class="thread-side">
+              <h3 class="topic-title">Pretraining, Scaling &amp; Architecture</h3>
+              <p class="topic-description">
+                How recurrence, depth-wise latent feedback, and token lookahead shape what Transformers learn across compute and KV budgets in dense and MoE pretraining.
+              </p>
+            </div>
+            <div class="publication-list">
+              <article class="publication-item">
+                <a class="paper-visual" href="https://arxiv.org/abs/2612.47510" aria-label="Open the Foresighter paper">
+                  <img src="assets/papers/foresighter.png" alt="Foresighter: scaling test-time compute by forecasting one token ahead within a shared KV budget" />
+                  <span class="paper-tag">Preprint 2026</span>
+                </a>
+                <div>
+                  <h3>Foresighter: Thinking Beyond the Next Token</h3>
+                  <p class="authors">Zihan Shao<sup>*</sup>, Siyu Chen<sup>*</sup>, <strong>Xuyuan Xiong</strong>, Jianliang He, Fengzhuo Zhang, Zhuoran Yang</p>
+                  <p class="equal-contribution"><sup>*</sup> Equal contribution</p>
+                  <p class="paper-summary">A second backbone pass predicts one token beyond a soft draft while reusing prefix KV, improving 22-task accuracy in Qwen3.5-2B SFT and dense or MoE pretraining while halving persistent KV relative to direct looping.</p>
+                  <p class="venue-line">arXiv preprint, 2026</p>
+                  <p class="paper-links">
+                    <a href="https://arxiv.org/abs/2612.47510">[arXiv]</a>
+                    <a href="https://github.com/ZihanShao/Foresighter">[code]</a>
+                  </p>
+                </div>
+              </article>
+
+              <article class="publication-item">
+                <a class="paper-visual" href="attention-latent-feedback/" aria-label="Open the Attention Latent Feedback project page">
+                  <img src="attention-latent-feedback/static/images/fig_teaser.png" alt="Attention Latent Feedback: each sublayer attends over the deeper outputs of the previous position, next to downstream accuracy of MoE-4.0B" />
+                  <span class="paper-tag">Preprint 2026</span>
+                </a>
+                <div>
+                  <h3>Attention Latent Feedback</h3>
+                  <p class="authors"><strong>Xuyuan Xiong<sup>*</sup></strong>, Siyu Chen<sup>*</sup>, Mengzhao Chen, Yue Su, Zhuoran Yang, Ping Luo, Xihui Liu</p>
+                  <p class="equal-contribution"><sup>*</sup> Equal contribution</p>
+                  <p class="paper-summary">Every sublayer attends over the previous token's outputs at and above its own depth, which lowers loss at every MoE scale from 1.6B to 4.0B while decoding stays one pass per token.</p>
+                  <p class="venue-line">arXiv preprint, 2026</p>
+                  <p class="paper-links">
+                    <a href="attention-latent-feedback/">[website]</a>
+                    <a href="https://arxiv.org/abs/2611.31154">[arXiv]</a>
+                    <a href="https://github.com/xjxyys/ALF">[code]</a>
+                  </p>
+                </div>
+              </article>
+
+              <article class="publication-item">
+                <a class="paper-visual" href="https://interactive-active-ai.github.io/NextTransformer/" aria-label="Open the NextTransformer observatory">
+                  <img src="assets/papers/nexttransformer.jpg" alt="NextTransformer: the Transformer observatory, toward the next generation of Transformers" />
+                  <span class="paper-tag">Project 2026</span>
+                </a>
+                <div>
+                  <h3>NextTransformer: An Open Framework and Fair Benchmark for Next-Generation Transformer Architectures</h3>
+                  <p class="paper-summary">One framework and one compute-matched protocol for attention, sparse, linear, looped, residual and hybrid Transformers, with an open observatory of audited results.</p>
+                  <p class="project-role">Co-Initiator</p>
+                  <p class="venue-line">Project 2026</p>
+                  <p class="paper-links">
+                    <a href="https://github.com/Interactive-Active-AI/NextTransformer">[code]</a>
+                    <a href="https://interactive-active-ai.github.io/NextTransformer/">[website]</a>
+                    <a href="https://interactive-active-ai.github.io/NextTransformer/docs/">[docs]</a>
+                  </p>
+                </div>
+              </article>
+
+              <article class="publication-item">
+                <a class="paper-visual" href="truncate-or-not/" aria-label="Open the Truncate or Not project page">
+                  <img src="truncate-or-not/static/images/teaser.png" alt="Overview of looped transformer scaling with truncated backpropagation" />
+                  <span class="paper-tag">arXiv 2026</span>
+                </a>
+                <div>
+                  <h3>Truncate or Not? A Scaling Study of Looped Transformers with Truncated Backpropagation</h3>
+                  <p class="authors"><strong>Xuyuan Xiong<sup>*</sup></strong>, Siyu Chen<sup>*</sup>, Zihan Shao, Yue Su, Weiyang Jin, Ping Luo, Zhuoran Yang, Xihui Liu</p>
+                  <p class="equal-contribution"><sup>*</sup> Equal contribution</p>
+                  <p class="paper-summary">A unified scaling law over nearly 600 runs favors full BPTT through fewer loops, and two fully trained loops beat a larger non-looped model with fewer parameters.</p>
+                  <p class="venue-line">arXiv preprint, 2026</p>
+                  <p class="paper-links">
+                    <a href="truncate-or-not/">[website]</a>
+                    <a href="https://arxiv.org/abs/2610.26030">[arXiv]</a>
+                    <a href="https://github.com/xjxyys/Truncate-or-Not">[code]</a>
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="thread-block" id="topic-posttraining">
+            <div class="thread-side">
+              <h3 class="topic-title">Post-Training &amp; Reasoning</h3>
+              <p class="topic-description">
+                Improving mathematical, logical, and sequential reasoning through Q-target reinforcement learning and adaptive neuro-symbolic meta-selection.
+              </p>
+            </div>
+            <div class="publication-list">
+              <article class="publication-item">
+                <a class="paper-visual" href="https://arxiv.org/abs/2609.30391" aria-label="Open the QTPT paper">
+                  <img src="assets/papers/qtpt.png" alt="QTPT and supervised pretraining comparison" />
+                  <span class="paper-tag">NeurIPS 2026</span>
+                </a>
+                <div>
+                  <h3>From Weak Data to Strong Policy: Q-Targets Enable Provable In-Context Reinforcement Learning</h3>
+                  <p class="authors">
+                    <a href="https://openreview.net/profile?id=~Yichen_Lin1">Yichen Lin<sup>*</sup></a>,
+                    <strong><a href="https://openreview.net/profile?id=~Xuyuan_Xiong1">Xuyuan Xiong<sup>*</sup></a></strong>,
+                    <a href="https://openreview.net/profile?id=~Xue_Wang9">Xue Wang</a>,
+                    <a href="https://openreview.net/profile?id=~Xiangfu_Meng3">Xiangfu Meng</a>,
+                    <a href="https://openreview.net/profile?id=~Mike_Mingcheng_Wei1">Mike Mingcheng Wei</a>,
+                    <a href="https://openreview.net/profile?id=~Tao_Yao2">Tao Yao</a>
+                  </p>
+                  <p class="equal-contribution"><sup>*</sup> Equal contribution</p>
+                  <p class="paper-summary">We propose QTPT, which replaces supervised behavior cloning with Bellman Q-target pretraining for in-context reinforcement learning, provably and empirically learning strong policies even from random or suboptimal offline trajectories.</p>
+                  <p class="venue-line">NeurIPS 2026</p>
+                  <p class="paper-links">
+                    <a href="https://arxiv.org/abs/2609.30391">[arXiv]</a>
+                  </p>
+                </div>
+              </article>
+
+              <article class="publication-item">
+                <a class="paper-visual" href="https://arxiv.org/abs/2409.19381" aria-label="Open the HybridMind paper">
+                  <img src="assets/papers/hybridmind.png" alt="HybridMind meta-selection between natural-language and symbolic reasoning paths" />
+                  <span class="paper-tag">NeurIPS-W 2025</span>
+                </a>
+                <div>
+                  <h3>HybridMind: Meta Selection of Natural Language and Symbolic Language for Enhanced LLM Reasoning</h3>
+                  <p class="authors">Simeng Han<sup>*</sup>, Tianyu Liu<sup>*</sup>, Chuhan Li<sup>*</sup>, <strong>Xuyuan Xiong</strong>, Arman Cohan</p>
+                  <p class="equal-contribution"><sup>*</sup> Equal contribution</p>
+                  <p class="paper-summary">HybridMind trains and prompts an adaptive meta-selector to route each mathematical or logical problem across natural-language, symbolic, and hybrid reasoning paths, outperforming single-paradigm baselines on FOLIO and MATH.</p>
+                  <p class="venue-line">NeurIPS 2025 Workshop on MATH-AI</p>
+                  <p class="paper-links">
+                    <a href="https://arxiv.org/abs/2409.19381">[arXiv]</a>
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="thread-block" id="topic-optimization">
+            <div class="thread-side">
+              <h3 class="topic-title">Optimization</h3>
+              <p class="topic-description">
+                Exact combinatorial and mixed-integer optimization algorithms for compact, interpretable sequential decision policies.
+              </p>
+            </div>
+            <div class="publication-list">
+              <article class="publication-item">
+                <a class="paper-visual" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/a9eef2d4f04e876674f4cb8f3c18bb52-Abstract-Conference.html" aria-label="Open the SPOT paper">
+                  <img src="assets/papers/spot-teaser-03.png" alt="SPOT and OMDT branching strategy comparison" />
+                  <span class="paper-tag">NeurIPS 2025</span>
+                </a>
+                <div>
+                  <h3>SPOT: Scalable Policy Optimization with Trees for Markov Decision Processes</h3>
+                  <p class="authors"><strong>Xuyuan Xiong</strong>, Pedro Chumpitaz-Flores, Kaixun Hua, Cheng Hua</p>
+                  <p class="paper-summary">SPOT formulates decision-tree policy optimization in MDPs as a mixed-integer program with reduced-space parallel branch-and-bound, computing compact, interpretable optimal policies an order of magnitude faster.</p>
+                  <p class="venue-line">NeurIPS 2025</p>
+                  <p class="paper-links">
+                    <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/a9eef2d4f04e876674f4cb8f3c18bb52-Abstract-Conference.html">[paper]</a>
+                    <a href="https://arxiv.org/abs/2510.19241">[arXiv]</a>
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="blog">
+          <h2>Blog</h2>
+          <div class="publication-list">
+            <article class="publication-item">
+              <a class="paper-visual" href="blog/feedback-source/" aria-label="Read the blog post Don't feed back the last block">
+                <img src="blog/feedback-source/assets/fig_wiring.png" alt="Feedback from the last block compared with feedback from a deep intermediate block" />
+                <span class="paper-tag">Blog 2026</span>
+              </a>
+              <div>
+                <h3><a href="blog/feedback-source/">Don't feed back the last block</a></h3>
+                <p class="paper-summary">In a sweep at two model sizes, a deep intermediate block provides the best feedback source at the same parameter count and compute. We explore why it may retain useful context while being less specialised for the output head.</p>
+                <p class="venue-line">Nov. 16, 2026 · 10 min read</p>
+                <p class="paper-links"><a href="blog/feedback-source/">[read]</a></p>
+              </div>
+            </article>
+            <article class="publication-item">
+              <a class="paper-visual" href="blog/looping-twice/" aria-label="Read the blog post The Benefit of Looping Twice">
+                <img src="blog/looping-twice/assets/hero.png" alt="A transformer without loops, 471M parameters, next to a looped transformer whose middle six layers run twice, 344M parameters: 27% fewer parameters" />
+                <span class="paper-tag">Blog 2026</span>
+              </a>
+              <div>
+                <h3><a href="blog/looping-twice/">The Benefit of Looping Twice: Parameter Savings with Little Added Compute</a></h3>
+                <p class="paper-summary">Looping the middle layers of a transformer twice reaches the same loss with about a third fewer parameters for a few percent more training compute, in dense and mixture-of-experts models; a scaling law fitted to nearly 600 runs shows why two loops are the sweet spot.</p>
+                <p class="venue-line">Nov. 2, 2026 · 15 min read</p>
+                <p class="paper-links">
+                  <a href="blog/looping-twice/">[read]</a>
+                  <a href="https://arxiv.org/abs/2610.26030">[arXiv]</a>
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="awards">
+          <h2>Honors and Awards</h2>
+          <ul class="award-list">
+            <li><span>Hong Kong PhD Fellowship Scheme (HKPFS)</span><time>2026</time></li>
+            <li><span>National Scholarship</span><time>2024, 2025</time></li>
+            <li><span>Shaoqiu Scholarship</span><time>2023</time></li>
+          </ul>
+        </section>
+
+        <section id="skills">
+          <h2>Skills</h2>
+          <p>Python (PyTorch), C++, Julia, Linux, HTML, LaTeX</p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>
+        © 2026 Xuyuan Xiong · Layout inspired by
+        <a href="https://selen-suyue.github.io/">Selen Su's homepage</a>
+      </p>
+    </footer>
+  </body>
+</html>
